@@ -8,7 +8,7 @@ At first, change directory to kubernetes dashboard repository of your fork.
 
 1. Run `aio/develop/run-npm-on-container.sh`.
 
-That's all. It will build container from your local repository, will create also kubernetes cluster for your dashboard using `kind`, and will run dashboard.
+That's all. It will build dashboard container from your local repository, will create also kubernetes cluster container for your dashboard using `kind`, and will run dashboard.
 Then you can see dashboard `http://localhost:8080` with your browser.
 
 ### 🌳 To run with your another kubernetes cluster.
@@ -20,9 +20,9 @@ Then you can see dashboard `http://localhost:8080` with your browser.
 
 These manipulations will build container, and run dashboard as default.
 
-### 🌴 To run npm commands described as you want.
+### 🌴 To run npm commands as you want.
 
-Also, you can run npm commands described in package.json individually as you want.
+Also, you can run npm commands described in package.json as you want.
 
 e.g.
 1. To test dashboard, run `aio/develop/run-npm-on-container.sh run test`
