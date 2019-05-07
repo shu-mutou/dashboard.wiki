@@ -32,5 +32,6 @@ e.g.
 
 1. Set `K8S_DASHBOARD_CMD` environment variable as `bash`.
 2. Run `aio/develop/run-npm-on-container.sh`.
-3. Run `docker exec -it k8s-dashboard-dev bash` to login the container.
-4. Run commands as you like.
+3. Run commands as you like.
+
+This runs container with `bash` command.
