@@ -39,7 +39,7 @@ After preparation of new translation file, update `i18n/locale conf.json` file t
 ```
 {"translations": [ "en", "fr" ]}
 ```
-To add `ja` translation file, add `"ja"` into `"translations"` array.
+To add Japanese translation file, add `"ja"` into `"translations"` array.
 ```
 {"translations": [ "en", "fr", "ja" ]}
 ```
