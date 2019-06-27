@@ -1,5 +1,3 @@
-# Getting started
-
 ## Extra easy way to build your development environment with docker.
 
 At first, change directory to kubernetes dashboard repository of your fork.
