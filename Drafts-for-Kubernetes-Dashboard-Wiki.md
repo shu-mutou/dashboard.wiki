@@ -1,1 +1,0 @@
-This wiki pages are drafts to update Kubernetes Dashboard Wiki pages.
