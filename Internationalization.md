@@ -41,9 +41,8 @@ After preparation of new translation file, update `i18n/locale conf.json` file t
 ```
 To add `ja` translation file, add `"ja"` into `"translations"` array.
 ```
-{"translations": [ "en", "fr" ]}
+{"translations": [ "en", "fr", "ja" ]}
 ```
-
 
 ## Build dashboard with translations
 
