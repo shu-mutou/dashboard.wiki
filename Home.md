@@ -1,1 +1,1 @@
-Welcome to the dashboard wiki!
+This wiki pages are drafts to update Kubernetes Dashboard Wiki.
