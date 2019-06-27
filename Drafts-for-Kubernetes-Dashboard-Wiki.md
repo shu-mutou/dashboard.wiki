@@ -1,4 +1,4 @@
-# Kubernetes Dashboard Wiki
+# Getting started
 
 ## Extra easy way to build your development environment with docker.
 
