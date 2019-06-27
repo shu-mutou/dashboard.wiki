@@ -34,6 +34,17 @@ All translation data is stored in `i18n/` directory in project's root. It includ
 Copy `i18n/messages.xlf` for your locale as `i18n/messages.[xx].xlf`, e.g. `messages.zh.xlf` or `messages.kr.xlf`.
 Then copy each `<source>` element as `<target>` element and translate text in the `<target>` element.
 
+After preparation of new translation file, update `i18n/locale conf.json` file to add new entry as follows:
+
+```
+{"translations": [ "en", "fr" ]}
+```
+To add `ja` translation file, add `"ja"` into `"translations"` array.
+```
+{"translations": [ "en", "fr" ]}
+```
+
+
 ## Build dashboard with translations
 
 Run `npm run build`. Or to run dashboard with newly compiled language files immediately, run `npm run start:prod`.
