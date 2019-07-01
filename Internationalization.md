@@ -30,7 +30,7 @@ Run `npm run fix:i18n`. It will execute `ng xi18n` and `xliffmerge`, they will u
 
 ### To translate new localizable text
 
-`xliffmerge` would copy new localizable texts from `<source>` element to `<target>` element in your language file, i.e. `i18n/messages.[locale].xlf`.
+`xliffmerge` would copy new localizable texts from `<source>` element to `<target>` element with `state="new"` attribute in your language file, i.e. `i18n/messages.[locale].xlf`.
 Find new localizable texts in `i18n/messages.[locale].xlf` file and translate text in the `<target>` element.
 
 ## Introducing new language
