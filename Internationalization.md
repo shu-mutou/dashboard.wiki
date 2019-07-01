@@ -10,10 +10,10 @@ Based on current browser locale the Dashboard can be displayed in one of the sup
 
 ## Building localized dashboard
 
-To show localized dashboard, need to build dashboard binary before.
+To show localized dashboard, you need to build dashboard binary before.
 To build dashboard binary, run `npm run build`. Or to run localized dashboard immediately, run `npm run start:prod`.
 
-Note: Building localized dashboard takes time, so development environment, e.g. `npm start`, is not compile localized versions.
+Note: Building localized dashboard takes time, so development environment, e.g. `npm start`, does not compile localized versions.
 
 ## Translation management
 
