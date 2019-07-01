@@ -10,9 +10,10 @@ Based on current browser locale the Dashboard can be displayed in one of the sup
 
 ## Building localized dashboard
 
-To show localized dashboard, need to build dashboard binary.
+To show localized dashboard, need to build dashboard binary before.
 To build dashboard binary, run `npm run build`. Or to run localized dashboard immediately, run `npm run start:prod`.
-Building localized dashboard takes time, so development environment, e.g. `npm start`, is not compile localized versions.
+
+Note: Building localized dashboard takes time, so development environment, e.g. `npm start`, is not compile localized versions.
 
 ## Translation management
 
@@ -32,7 +33,7 @@ Run `npm run fix:i18n`. It will execute `ng xi18n` and `xliffmerge`, they will u
 `xliffmerge` would copy new localizable texts from `<source>` element to `<target>` element in your language file, i.e. `i18n/messages.[locale].xlf`.
 Find new localizable texts in `i18n/messages.[locale].xlf` file and translate text in the `<target>` element.
 
-### Introducing new language
+## Introducing new language
 
 1. Add your language code, e.g. `fr` or `ja`, into `"languages"` array of `"xfillmergeOptions"` in `package.json` file.
 2. Run `npm run fix:i18n`. Then translation file for your language, e.g. `i18n/messages.fr.xlf` would be generated.
