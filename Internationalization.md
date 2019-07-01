@@ -2,7 +2,7 @@
 
 ## To show dashboard in your language.
 
-Based on current browser locale the Dashboard can be displayed in one of the supported languages listed below. In case it does not work make sure that your browser's locale is identified with correct language code.
+Based on current browser locale the Dashboard can be displayed in one of the supported languages listed below. In case it does not work, make sure that your browser's locale is identified with correct language code.
 
 | Language          | Code |
 --------------------|------|
@@ -13,7 +13,7 @@ Based on current browser locale the Dashboard can be displayed in one of the sup
 ## Introducing new localizable text
 
 Localization is handled by [Angular](https://angular.io/guide/i18n).
-In Angular template html files, add `i18n` attribute into tag surrounding new text.
+Add `i18n` attribute into tag surrounding new text in Angular template html files.
 
 ### To update translation source file and translated files 
 
