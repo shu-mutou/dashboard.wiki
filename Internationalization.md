@@ -1,5 +1,7 @@
 # 2.0.0 or later
 
+___THIS WOULD BE ADDED INTO `docs/` UNDER REPOSITORY___
+
 Based on current browser locale the Dashboard can be displayed in one of the supported languages listed below. In case it does not work, make sure that your browser's locale is identified with correct language code.
 
 | Language          | Code |
