@@ -1,10 +1,11 @@
 # 2.0.0 or later
 
-
 ----
 
 ___MESSAGE___
-_SIG UI cut new Kubernetes Dashboard as `v2.0.0-beta1` at July 5th and has plan to release v2.0.0 in this summer!! But i18n file format have been changed and i18n files for former version have been dropped this year. Recently translation files for French and Japanese were newly created or re-created, also new pipeline for i18n completed. So we are happy if folks would submit PR to dashboard repository for re-creating your language file. To re-create your language file, please see folowing documentation. Also, we would be appreciated if you could propose improvement of new pipeline for i18n. Following documentation would be migrated into [`docs/`](https://github.com/kubernetes/dashboard/blob/master/docs/developer/internationalization.md) under Kubernetes Dashboard repository._
+_SIG UI cut new Kubernetes Dashboard as `v2.0.0-beta1` at July 5th and has plan to release v2.0.0 in this summer!! But i18n file format have been changed and i18n files for former version have been dropped this year. Recently translation files for French and Japanese were newly created or re-created, also new pipeline for i18n completed. So we are happy if folks would submit PR to dashboard repository for re-creating your language file. To re-create your language file, please see folowing documentation. Also, we would be appreciated if you could propose improvement of new pipeline for i18n._
+
+_**This documentation have been migrated under [`docs/`](https://github.com/kubernetes/dashboard/blob/master/docs/developer/internationalization.md) in Kubernetes Dashboard repository.**_
 
 ----
 
